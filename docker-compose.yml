@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+
+  hostfully-api:
+    build: .
+    container_name: hostfully-api
+    ports:
+      - "8080:8080"
